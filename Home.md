@@ -67,7 +67,7 @@ Artists:
 1. Artists can follow other artists.
 2. Artists can follow critics.
 
-## Relation between artists and domain objects:
+## Relation between users and domain objects:
 
 User:
 1. Users can listen to songs.
