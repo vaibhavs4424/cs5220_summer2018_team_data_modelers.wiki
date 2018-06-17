@@ -23,15 +23,15 @@ The human users relevant to our application are as follows:
 ## Goals for human users:
 
 User:
-1. User can login to our application.
-2. User can listen to music.
-3. User can follow artists.
-4. User can like songs.
-5. User can create and manage playlists.
-6. User can see reviews by critics.
+1. Users can login to our application.
+2. Users can listen to music.
+3. Users can follow artists.
+4. Users can like songs.
+5. Users can create and manage playlists.
+6. Users can see reviews by critics.
 
 Artist:
-1. Artist can see followers.
+1. Artists can see followers.
 2. Artists can follow other artists.
 3. Artists can see reviews and ratings.
 4. Artists can authorize themselves as legitimate artists
@@ -47,6 +47,64 @@ Admin:
 2. Admins can perform CRUD operations on artists.
 3. Admins can perform CRUD operations on critics. 
 4. Admins can delete reviews. 
+
+## Relations among users:
+
+User:
+1. Users can follow artists.
+2. Users can follow critics.
+
+Critics:
+1. Critics can follow artists.
+2. Critics can review artists.
+
+Admin:
+1. Admins can perform CRUD operations on users.
+2. Admins can perform CRUD operations on artists.
+3. Admins can perform CRUD operations on critics.
+
+Artists:
+1. Artists can follow other artists.
+2. Artists can follow critics.
+
+## Relation between artists and domain objects:
+
+User:
+1. Users can listen to songs.
+2. Users can create playlists.
+3. Users can see reviews by critics.
+
+Artists:
+1. Artists can see reviews and ratings.
+2. Artists can view their albums.
+
+Critics:
+1. Critics can review songs.
+2. Critics can review albums.
+
+Admin:
+1. Admin can perform CRUD operations on songs.
+2. Admin can perform CRUD operations on albums.
+
+## Relation among domain objects:
+
+Songs:
+1. Songs can be added in playlists.
+2. Songs are a part of albums.
+3. Songs have reviews.
+
+Albums:
+1. Albums contain songs.
+2. Albums have reviews.
+
+Playlist:
+1. Songs can be added in playlists.
+2. Songs can be deleted from playlists.
+
+Reviews:
+1. Reviews can be added for songs.
+2. Reviews can be added for albums.
+
 
 
 
