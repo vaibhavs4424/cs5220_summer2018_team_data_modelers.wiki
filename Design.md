@@ -4,18 +4,18 @@ The detailed design of the online music library "InstaSongs" has been made with 
 # Class Diagram:
 [[images/cs5200_MusicApplication.png]]
 
-#SEQUENCE Diagrams:
+# SEQUENCE Diagrams:
 
 ## Sequence diagram between artists, user and critics
-[[images/images/Actor_Actor_Page1.png]]
+[[images/Actor_Actor_Page1.png]]
 
 ## Sequence diagram of user listening to songs/albums and creating playlists
-[[images/images/Actor_Actor_Page2.png]]
+[[images/Actor_Actor_Page2.png]]
 
 ## Sequence diagram of interaction of System to API
-[[images/images/Actor_Actor_Page3.png]]
+[[images/Actor_Actor_Page3.png]]
 
 ## Sequence diagram of critics adding reviews and artists and users viewing the reviews
-[[images/images/Actor_Actor_Page4.png]]
+[[images/Actor_Actor_Page4.png]]
 
  
