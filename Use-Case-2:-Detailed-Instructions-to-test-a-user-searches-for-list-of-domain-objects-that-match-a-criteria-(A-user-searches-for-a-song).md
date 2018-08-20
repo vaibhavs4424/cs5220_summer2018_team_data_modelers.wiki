@@ -1,5 +1,5 @@
-# Use Case : An User searches a song/artist
-In our android application 'InstaSongs' an user has two options to search: 
+# Use Case : A User searches a song/artist
+In our android application 'InstaSongs' a user has two options to search: 
 1. Search By Song
 2. Search By Artist
 The detailed step by step guidelines to test that use case are described below:
